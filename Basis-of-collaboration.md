@@ -1,4 +1,4 @@
-### What got-it **cannot** offer:
+### What got-it _cannot_ offer:
 * Money
 * Jobs
 
