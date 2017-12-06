@@ -14,7 +14,7 @@
 * Don't run away if your code breaks something. Fix it before you leave the team ;-).
 
 ### Interest of Tobi:
-* Have a learning project working with good people
+* Have a learning project working and with good people
 * Create a cool product
 * Potentially using the output as a MVP to really launch the business (if Interviews some companies are not promising). This would be in another setting and involve getting investors on board and hiring a experienced team
 
